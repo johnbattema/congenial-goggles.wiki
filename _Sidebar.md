@@ -1,2 +1,2 @@
 * [Home](Home)
-* [Make Magic](Make Magic)
+* [Making the Magic](Make Magic)
